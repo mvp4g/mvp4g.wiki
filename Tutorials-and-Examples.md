@@ -9,3 +9,10 @@ To help you understand the framework, Mvp4g comes with tutorials and examples. Y
 Take a look at the [mvp4g-example repository](https://github.com/FrankHossfeld/mvp4g-examples). 
 
 #Projects
+Santa Exchange: The web site lets users manage a gift exchange and send invitations via email to create a Secret Santa party. This project code is intended to provide a solid foundation for building other web sites in the future and to demo all of the features needed in an enterprise-quality software project using these technologies. The best part, this project is open-source. This great example is available thanks to Kenneth Pronovici.
+
+Xplana: Xplana is the new student learning platform that bridges social networking and the traditional elements of education.
+
+Nimble: Nimble is a revolutionary Social Relationship Manager that links contacts, calendars and communication to social listening and engagement.
+
+Zeitarbeit Pro (in German): This project illustrates a complete HR product to manage employees, candidates, clients, orders, bills, payrolls... It has been developed by Hossfeld Solutions using Mvp4g and GXT. (User-id: user003, password: pass003)
