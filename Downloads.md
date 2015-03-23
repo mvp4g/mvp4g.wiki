@@ -11,8 +11,8 @@ Release Notes are available here: ([Release Notes 1.5.0]())
 
 ###Downloads
 * mvp4g - jar: ([Download here](http://www.hossfeld-solutions.de/mvp4g/downloads/1.5.0/mvp4g-1.5.0.jar))
-* mvp4g - javadoc: ([Download here]())
-* mvp4g - sources: ([Download here]())
+* mvp4g - javadoc: ([Download here](http://www.hossfeld-solutions.de/mvp4g/downloads/1.5.0/mvp4g-1.5.0-javadoc.jar))
+* mvp4g - sources: ([Download here](http://www.hossfeld-solutions.de/mvp4g/downloads/1.5.0/mvp4g-1.5.0-sources.jar))
 
 ###Fixed Issues
 * NotFoundEvent not fire for child module events. ([Issue 112](https://github.com/FrankHossfeld/mvp4g/issues/112))
