@@ -18,7 +18,7 @@ Release Notes are available here: ([Release Notes 1.5.0]())
 * NotFoundEvent not fire for child module events. ([Issue 112](https://github.com/FrankHossfeld/mvp4g/issues/112))
 * Multiple presenter failed to inject itself to the enclosed reverse view ([Issue 115](https://github.com/FrankHossfeld/mvp4g/issues/115))
 * Error should be thrown if historyOnStart is set to true for child module. ([Issue 121](https://github.com/FrankHossfeld/mvp4g/issues/121))
-* Patch for update mvp4g for last gin 2.1.2 and gwt 2.6.0 ([Issue 128](https://github.com/FrankHossfeld/mvp4g/issues/128))
 
 ###Improvements
 * Support IncrementalGenerator for SuperDevMod
+* Patch for update mvp4g for last gin 2.1.2 and gwt 2.7.0
