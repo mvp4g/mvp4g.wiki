@@ -1,4 +1,0 @@
-Test Sidebar
-
-EventBus
-Presenter
