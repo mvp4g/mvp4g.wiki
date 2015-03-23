@@ -1,5 +1,3 @@
-# Integrating mvp4g in your project
-
 ## Introduction
 
 To integrate Mvp4g into your project, the following steps need to be done
