@@ -10,7 +10,7 @@ Release Notes are available here: ([Release Notes 1.5.0]())
 
 
 ###Downloads
-* mvp4g - jar: ([Download here]())
+* mvp4g - jar: ([Download here](http://www.hossfeld-solutions.de/mvp4g/downloads/1.5.0/mvp4g-1.5.0.jar))
 * mvp4g - javadoc: ([Download here]())
 * mvp4g - sources: ([Download here]())
 
