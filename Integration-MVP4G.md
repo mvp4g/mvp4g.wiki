@@ -41,16 +41,16 @@ If you want to display your project inside a RootPanel, you can:
 ```
 * or have the following lines (and only the following lines) in your entry-point
 ```
-Mvp4gModule module = (Mvp4gModule)GWT.create( Mvp4gModule.class );
+Mvp4gModule module = (Mvp4gModule) GWT.create(Mvp4gModule.class);
 module.createAndStartModule();  
-RootPanel.get().add( (Widget)module.getStartView() );  
+RootPanel.get().add((Widget)module.getStartView());  
 ```
 #####Using RootLayoutPanel?
 If you want to display your project inside a RootLayoutPanel (needed incase you use Layout), you need the following lines (and only the following lines) in your entry-point :
 ```
-Mvp4gModule module = (Mvp4gModule)GWT.create( Mvp4gModule.class );
+Mvp4gModule module = (Mvp4gModule) GWT.create(Mvp4gModule.class);
 module.createAndStartModule();
-RootLayoutPanel.get().add( (Widget)module.getStartView() );
+RootLayoutPanel.get().add((Widget) module.getStartView());
 ```
 
 #####Event bus, presenters, views...
