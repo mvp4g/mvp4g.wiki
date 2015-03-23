@@ -6,7 +6,7 @@
 * Release 1.3.1: [Click here](http://mvnrepository.com/artifact/com.googlecode.mvp4g/mvp4g/1.3.1)
 
 ##Release 1.5.0 (08/04/2014)
-Release Notes are available here: ([Release Notes 1.5.0]())
+Release Notes are available here: ([Release Notes 1.5.0](https://github.com/FrankHossfeld/mvp4g/wiki/Release-Notes))
 
 
 ####Downloads
