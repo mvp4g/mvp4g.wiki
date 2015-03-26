@@ -3,10 +3,8 @@ Mvp4g manages the injection of the view to a presenter thanks to the @Presenter 
 ```
 @Presenter(view=OneView.class)
 public class OnePresenter extends LazyPresenter<IOneView> {
-
         @Inject
         private IOneServiceAsync oneService;
-
 }
 ```
 The injection of the view to the presenter still has to be managed by Mvp4g (thanks to the @Presenter annotation). Trying to inject the view to the presenter thanks GIN would be useless as it would create 2 views for your presenters (one created by Mvp4g, the other by the GIN injection). This choice was made to keep the use of GIN optional and also to let Mvp4g control that a view is injected to the presenter.
@@ -17,8 +15,9 @@ You can now use the GIN feature to inject your services to your presenters but y
 If you start using GIN, the first you may have to do is to define your GIN modules (see see GIN website for more information). Once you have defined your modules, you will need to tell Mvp4g to use them thanks to the ginModules attribute of the @Events that annotates your event bus interface. You can specify one or several GIN modules to use.
 ```
 @Events(..., ginModules={MyGinModule1.class, MyGinModule2.class})
-public interface MyEventBus extends EventBus {
-
+public interface MyEventBus
+  extends EventBus {
+  ...
 }
 ```
 #####Using GIN to manage nested views
@@ -29,11 +28,9 @@ This method is really useful in case the nested view can be dynamically changed.
 In order to do this, you need to: - inject the nested view inside the main view:
 ´´´
 public class MainView ... {
-
         @Inject
         NestedView nestedView;
         ...
-  
 }
 ´´´
 -set the nested view as a singleton in order the same instance to be injected in the nested presenter & the main presenter:
@@ -47,25 +44,23 @@ public class NestedView ... {
 ´´´
 @EventBus(startView=MainView.class)
 public interface OneEventBus extends EventBus {
-        
         @Event(handler=MainPresenter.class, bind=NestedPresenter.class}
         void start();
         ...
 }
 
 @Presenter(view=NestedView.class)
-public class NestedPresenter extends BasePresenter<NestedPresenter.INestedView, OneEventBus>{
-
-        public interface INestedView {...}
+public class NestedPresenter extends BasePresenter<NestedPresenter.INestedView, OneEventBus> {
+        public interface INestedView {
+                ...
+        }
         
         public void bind(){
                 //bind your view
         }
-        
         ...        
 }
 ´´´
-
 #####Creating Cross-Module Singleton
 Since each module has its own injector, if you define a class as a singleton with GIN, you will still have one instance for each module.
 
@@ -79,7 +74,6 @@ public class MyGinModule extends AbstractGinModule {
     protected void configure() { 
         //add here any extra configuration you need 
     } 
-
     @Provides 
     public CrossModuleSingleton getCrossModuleObject(){ 
         if (SINGLETON == null) { 
