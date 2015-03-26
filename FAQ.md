@@ -44,7 +44,7 @@ Thanks to the third line, the start view of the module is added to the Root pane
 Mvp4g is 100% Java so it is guaranteed to be compatible with all the browsers thanks to the GWT compiler.
 
 #####How fast is Mvp4g compared to GWT Handler Manager?
-You can look at this page [Mvp4g Performances](n/a) that compares Mvp4g and [GWT Handler Manager](http://www.gwtproject.org/javadoc/latest/com/google/gwt/event/shared/HandlerManager.html). As you can see with the result, Mvp4g event bus processes events faster than GWT HandlerManager. However time to process a few events is almost equal to 0 for both event bus and in most cases applications won't send more than 1 or 2 events at a time. To sum up, you can use Mvp4g without worrying to make your application slow.
+You can look at this page [Mvp4g Performances](https://github.com/FrankHossfeld/mvp4g/wiki/Performance) that compares Mvp4g and [GWT Handler Manager](http://www.gwtproject.org/javadoc/latest/com/google/gwt/event/shared/HandlerManager.html). As you can see with the result, Mvp4g event bus processes events faster than GWT HandlerManager. However time to process a few events is almost equal to 0 for both event bus and in most cases applications won't send more than 1 or 2 events at a time. To sum up, you can use Mvp4g without worrying to make your application slow.
 
 #####Can Mvp4g be used with gwt-dispath or restful services?
 Yes, Mvp4g let you use anything you want for the back-end communication. You can look at
