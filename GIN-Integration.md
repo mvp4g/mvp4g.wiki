@@ -33,7 +33,7 @@ public class MainView ... {
         @Inject
         NestedView nestedView;
         ...
-        
+  
 }
 ´´´
 -set the nested view as a singleton in order the same instance to be injected in the nested presenter & the main presenter:
