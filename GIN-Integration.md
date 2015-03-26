@@ -119,7 +119,7 @@ The first step is then to define a deferred property inside our GWT xml file:
         ...
 </module>
 ´´´               
-![Attention](https://github.com/FrankHossfeld/mvp4g/etc/images/attentionSmall.png)
+![Attention](https://github.com/FrankHossfeld/mvp4g/raw/master/etc/images/attentionSmall.png)
  '.' is not a valid value for a deferred property so you will have to replace it by '$'. Thus com.mvp4g.client.DefaultMvp4gGinModule becomes com$mvp4g$client$DefaultMvp4gGinModule
 
 Now that you have defined this property, you can just tell Mvp4g to use it:
