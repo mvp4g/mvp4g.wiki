@@ -1,12 +1,12 @@
 ####GIN Integration
 Mvp4g manages the injection of the view to a presenter thanks to the @Presenter annotation. Now the framework integrates GIN in order to give the possibility to use the power of GIN. Any Mvp4g element(presenters, views, history converters & event handlers) is now generated thanks to a GIN injector, which means that you can use GIN features to inject any object to your presenters, views & history converters:
-```
+´´´
 @Presenter(view=OneView.class)
 public class OnePresenter extends LazyPresenter<IOneView> {
         @Inject
         private IOneServiceAsync oneService;
 }
-```
+´´´
 The injection of the view to the presenter still has to be managed by Mvp4g (thanks to the @Presenter annotation). Trying to inject the view to the presenter thanks GIN would be useless as it would create 2 views for your presenters (one created by Mvp4g, the other by the GIN injection). This choice was made to keep the use of GIN optional and also to let Mvp4g control that a view is injected to the presenter.
 
 You can now use the GIN feature to inject your services to your presenters but you can still the @InjectService? annotation.
