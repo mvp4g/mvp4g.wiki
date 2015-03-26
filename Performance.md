@@ -13,11 +13,11 @@ You can find the test project [here](todomvp4gperformancesproject) and try it [h
 ####Results
 #####IE 8
 
-|Number of events sent  | Mvp4g Event bus | GWT HandlerManager | 
-|                       | (time in ms)    | (time in ms)       |
+|Number of events sent|Mvp4g Event bus|GWT HandlerManager| 
+||(time in ms)|(time in ms)|
 |-----------------------|-----------------|--------------------|
-|10 x 1|	1|	3
-|10 x 10|	4|	27
+|10 x 1|1|3
+|10 x 10|4|27
 |10 x 100|41|276
 |10 x 1000|412|2745
 |10 x 10000|6561|error before the end
