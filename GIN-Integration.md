@@ -42,7 +42,7 @@ public class NestedView ... {
         ...
 }
 ```
--make sure your nested presenter is binded with the nested view before its view is displayed, otherwise no action from the view will be managed. The easiest way to do this, it's use a bind feature. For example, if your nested view is displayed at start, it can handle the start event.
+- make sure your nested presenter is binded with the nested view before its view is displayed, otherwise no action from the view will be managed. The easiest way to do this, it's use a bind feature. For example, if your nested view is displayed at start, it can handle the start event.
 ```
 @EventBus(startView=MainView.class)
 public interface OneEventBus extends EventBus {
