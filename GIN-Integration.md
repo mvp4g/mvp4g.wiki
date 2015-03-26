@@ -21,14 +21,13 @@ public interface MyEventBus extends EventBus {
 
 }
 ```
-
 #####Using GIN to manage nested views
 Before GIN injection, if you wanted to display a view inside another view, you had to: - define an event in order the nested presenter pass its view to the main presenter. - have the main presenter handles this event and call a method on the main view to add the nested view. - define a method in the view to add the nested view.
 
 This method is really useful in case the nested view can be dynamically changed. It may seem like a lot of boilerplate code in case your view will always stay the same (for example, you may have an application with a header, a menu and a footer that will always be the same but you want to have a presenter for each of these sections). Thanks to GIN, you can ease this process by injecting the view of the nested presenter directly inside the view of the main presenter.
 
 In order to do this, you need to: - inject the nested view inside the main view:
-```
+´´´
 public class MainView ... {
 
         @Inject
@@ -83,7 +82,7 @@ public class MyGinModule extends AbstractGinModule {
 
     @Provides 
     public CrossModuleSingleton getCrossModuleObject(){ 
-        if(SINGLETON == null){ 
+        if (SINGLETON == null) { 
             SINGLETON = new CrossModuleSingleton(); 
         } 
         return SINGLETON; 
@@ -120,6 +119,7 @@ The first step is then to define a deferred property inside our GWT xml file:
         ...
 </module>
 ´´´               
+![Attention](https://github.com/FrankHossfeld/mvp4g/etc/images/attentionSmall.png)
  '.' is not a valid value for a deferred property so you will have to replace it by '$'. Thus com.mvp4g.client.DefaultMvp4gGinModule becomes com$mvp4g$client$DefaultMvp4gGinModule
 
 Now that you have defined this property, you can just tell Mvp4g to use it:
