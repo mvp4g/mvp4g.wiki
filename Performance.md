@@ -21,18 +21,15 @@ Number of events sent | Mvp4g Event bus | GWT HandlerManager|
 | 10 x 1000 | 412 | 2745
 | 10 x 10000 | 6561 | error before the end
 
-#####FF 3.5
+#####FF 3.5 (time in ms)
 
-Number of events sent	Mvp4g Event bus
-
-(time in ms)	GWT HandlerManager?
-
-(time in ms)
-10 x 1	0	1
-10 x 10	2	10
-10 x 100	19	96
-10 x 1000	186	948
-10 x 10000	1073	4791
+Number of events sent | Mvp4g Event bus | GWT HandlerManager| 
+| -----------------------: | -----------------: | --------------------: |
+| 10 x 1 | 0 | 1
+| 10 x 10 | 2 | 10
+| 10 x 100 | 19 | 96
+| 10 x 1000 | 186 | 948
+| 10 x 10000 | 1073 | 4791
 
 ####Conclusion
 Mvp4g event bus processes events faster than GWT HandlerManager. However time to process a few events is the same and in most cases applications won't send more than 1 or 2 events at a time.
