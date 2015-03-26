@@ -1,5 +1,10 @@
 *If you have other questions about the framework or would like further information about a question, just let me know by leaving a message on the FAQ discussion in the [Mvp4g Google group] (http://groups.google.com/group/mvp4g/).*
 
+####General
+#####What's the class diagram of the framework?
+
+![]
+
 What's a presenter?
 In a MVP architecture, the presenter is in charge of the logic of the application. It acts upon the model and the view.
 
