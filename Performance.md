@@ -11,10 +11,9 @@ Events instances needed to send events to GWT HandlerManager are created before 
 You can find the test project [here](todomvp4gperformancesproject) and try it [here](mvp4gperfomramce at app engine).
 
 ####Results
-#####IE 8
+#####IE 8 (time in ms)
 
 Number of events sent | Mvp4g Event bus | GWT HandlerManager| 
- | (time in ms) | (time in ms) |
 | -----------------------: | -----------------: | --------------------: |
 | 10 x 1 | 1 | 3
 | 10 x 10 | 4 | 27
