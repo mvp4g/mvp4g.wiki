@@ -26,6 +26,7 @@ Before GIN injection, if you wanted to display a view inside another view, you h
 This method is really useful in case the nested view can be dynamically changed. It may seem like a lot of boilerplate code in case your view will always stay the same (for example, you may have an application with a header, a menu and a footer that will always be the same but you want to have a presenter for each of these sections). Thanks to GIN, you can ease this process by injecting the view of the nested presenter directly inside the view of the main presenter.
 
 In order to do this, you need to: - inject the nested view inside the main view:
+
 ´´´
 public class MainView ... {
         @Inject
@@ -33,7 +34,9 @@ public class MainView ... {
         ...
 }
 ´´´
+
 -set the nested view as a singleton in order the same instance to be injected in the nested presenter & the main presenter:
+
 ´´´
 @Singleton
 public class NestedView ... {
