@@ -6,7 +6,7 @@
 * Release 1.3.1: [Click here](http://mvnrepository.com/artifact/com.googlecode.mvp4g/mvp4g/1.3.1)
 
 ####Release 1.5.0 (08/04/2014)
-Release Notes are available here: ([Release Notes 1.5.0](https://github.com/FrankHossfeld/mvp4g/wiki/Release-Notes))
+Release Notes are available here: ([Release Notes 1.5.0](https://github.com/mvp4g/mvp4g/wiki/Release-Notes))
 
 
 #####Downloads
@@ -15,9 +15,9 @@ Release Notes are available here: ([Release Notes 1.5.0](https://github.com/Fran
 * mvp4g - sources: ([Click here](http://www.gwt4e.org/mvp4g/releases/1.5.0/mvp4g-1.5.0-sources.jar))
 
 #####Fixed Issues
-* NotFoundEvent not fire for child module events. ([Issue 112](https://github.com/FrankHossfeld/mvp4g/issues/112))
-* Multiple presenter failed to inject itself to the enclosed reverse view ([Issue 115](https://github.com/FrankHossfeld/mvp4g/issues/115))
-* Error should be thrown if historyOnStart is set to true for child module. ([Issue 121](https://github.com/FrankHossfeld/mvp4g/issues/121))
+* NotFoundEvent not fire for child module events. ([Issue 112](https://github.com/mvp4g/mvp4g/issues/112))
+* Multiple presenter failed to inject itself to the enclosed reverse view ([Issue 115](https://github.com/mvp4g/mvp4g/issues/115))
+* Error should be thrown if historyOnStart is set to true for child module. ([Issue 121](https://github.com/mvp4g/mvp4g/issues/121))
 
 #####Improvements
 * Support IncrementalGenerator for SuperDevMod
