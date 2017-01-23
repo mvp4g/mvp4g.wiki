@@ -1,7 +1,7 @@
 ##Release Notes
 
-####1.6.0-SNAPSHOT
-* maven build now works with GWT 2.7.0 and older version of GWT
+####1.5.1 (01/23/2017)
+* Compatibilité with gwtpishstate on gwt 2.7.0 ( Issue 128 )
 
 ####1.5.0 (08/04/14)
 * Support IncrementalGenerator? for SuperDevMod?.
